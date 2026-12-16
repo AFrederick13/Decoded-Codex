@@ -25,11 +25,11 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 * Anicca (Impermanence): All of conditioned existence is in constant states of change.
 
-* Dukkha (Suffering): Attachment to impermanent things causes dissatisfaction.
+* Dukkha (Suffering): Conditioned existence cannot provide a permanent satisfaction.
 
 * Anatta (Non-Self): No permanent "self" or "soul". The "self" is a dynamic collection of changing physical and mental processes.
 
-* Nirvana (Extinguishing): The "blowing out" of the passions, leading to release of Dukkha (suffering) and Samsara (cycle of repeated birth).
+* Nirvana (Extinguishing): The "blowing out" of the passions, leading to release from Dukkha (suffering) and Samsara (cycle of repeated birth).
 
 * Karma (Action): Intentional actions leading to consequences that shape further experiences.
 
@@ -39,7 +39,7 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 * Dukkha (suffering). Existence involves suffering, anxiety, pain.
 
-* Samudaya (cause). Suffering is linked to desire, craving, wanting.
+* Samudaya (cause). Suffering is linked to clinging desire, craving, wanting.
 
 * Nirodha (cessation). Suffering may be resolved by overcoming attachments.
 
@@ -63,7 +63,7 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 * Right Mindfulness: Ensure a clear and watchful awareness of the mind, remaining strongly attentive.
 
-* Right Samadhi: Concentration and training of the mind through proper meditative practices.
+* Right Concentration: Training of the mind through proper meditative practices.
 
 ---
 
@@ -85,11 +85,11 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 * **Mahayana** ('Great Vehicle') 53% - 62% of followers
   
-  * The largest branch, focused on the altruistic intention to become enlightened for the sake of all beings.
+  * The largest branch, centered on the Bodhisattva ideal, seeking full Buddhahood out of universal compassion to liberate all beings.
 
 * **Theravada** ('School of the Elders') 35% - 38% of followers
 
-  * The oldest surviving school, emphasizing the attainment of self-liberation.
+  * The oldest surviving school, emphasizing the early teachings and the Arhat ideal of attaining individual liberation.
 
 * **Vajrayana** ('Diamond Vehicle') ~6% of followers
 
@@ -103,7 +103,7 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
   * Primary Texts: Vinaya Piṭaka (Discipline/Rules), Sutta Piṭaka (Discourses/Sayings), and Abhidhamma Piṭaka (Philosophy).
 
-  * Description: The complete "Triple Basket" preserved in the Pali language, and the oldest surviving texts of Buddhism.
+  * Description: The complete "Triple Basket" preserved in the Pali language, and some of the oldest surviving texts of Buddhism.
 
   * Authority: For Theravada, this is the sole and final authority. They generally view later texts as non-canonical or unverified.
 
@@ -111,13 +111,13 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
   * Primary Texts: The Lotus Sutra, Heart Sutra, Diamond Sutra, Avataṃsaka Sutra, Lankavatara Sutra, Pure Land Sutras, etc.
 
-  * Description: These texts emerged later in written form and record the "Bodhisattva Path", the goal of staying in the cycle of rebirth for the sake of all beings.
+  * Description: These texts emerged later in written form and record the "Bodhisattva Path", the goal of awakening for the purpose of liberating all other beings.
 
   * Authority: For Mahayana, these are often regarded as the highest authority. They typically view the earlier teachings as more specifically foundational and elementary.
 
 * The Vajrayana: The Tantras (Broad Vajrayana) and The Tibetan Canon (Tibetan Buddhism - A form of Vajrayana)
 
-  * Primary Texts: The Tantras (vast collection(s) used in various schools of Vajrayana) and The Kangyur and Tengyur (used in Tibetan Buddhism).
+  * Primary Texts: The Tantras (vast collections used in various schools of Vajrayana) and The Kangyur and Tengyur (used in Tibetan Buddhism, which incorporate the Tantras alongside sutras and commentaries).
 
   * Description: These focus on "esoteric" practices using ritual, visualization, and mudras to achieve enlightenment in a single lifetime.
 
@@ -129,9 +129,9 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 * Siddhartha Gautama (The Buddha)
 
-* Ānanda (Attendant of the Buddha)
+* Ānanda (Attendant of The Buddha)
 
-* Mahāprajāpatī Gautamī (First ordained Woman)
+* Mahāprajāpatī Gautamī (First ordained woman)
 
 <br>
 
@@ -147,13 +147,13 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 ## Early History
 
-Buddhism developed from the teachings of Siddhartha Gautama (the Buddha) in the region of the ancient Indian subcontinent (Modern day India and Nepal). The precise dates of his life are debated, but generally place his death between 483 and 400 BCE. Siddhartha was said to be a former prince who renounced his royal life to find the end of suffering, eventually attaining Enlightenment (Bodhi) in meditation under a Bodhi tree. He spent the next 45 years teaching his doctrines, including the "Middle Way", a path between extreme asceticism and sensual indulgence.
+Buddhism developed from the teachings of Siddhartha Gautama (The Buddha) in the region of the ancient Indian subcontinent (modern day India and Nepal). The precise dates of his life are debated, but generally place his death between 483 and 400 BCE. Siddhartha was said to be a former prince who renounced his royal life to find the end of suffering, eventually attaining enlightenment (Bodhi) in meditation under a Bodhi tree. He spent the next 45 years teaching his doctrines, including the "Middle Way", a path between extreme asceticism and sensual indulgence.
 
-The movement initially consisted of a small group of monastic followers (the Sangha) who wandered with the Buddha, and lay supporters who provided them with food and robes. The Buddha gained the patronage of kings like Bimbisara and Pasenadi, allowing the Sangha (assembly) to grow rapidly, gathering several thousand followers. After the Buddha's death, his teachings were preserved orally, until eventually being written down in the 1st century BCE.
+The movement initially consisted of a small group of monastic followers (the Sangha) who wandered with The Buddha, and lay supporters who provided them with food and robes. The Buddha gained the patronage of kings like Bimbisara and Pasenadi, allowing the Sangha (assembly) to grow rapidly, gathering several thousand followers. After The Buddha's death, his teachings were preserved orally, until eventually being written down in the 1st century BCE.
 
-Differing interpretations over monastic rules and the nature of an Arhat (enlightened being) eventually led to the first major schism roughly a century later. This split the community into the Sthavira Nikāya (Elders) and the Mahāsāṃghika (Great Assembly), forming different opinions on several matters.
+Differing interpretations over monastic rules, and according to late accounts, the nature of an Arhat (enlightened being), eventually led to the first major schism roughly a century after The Buddha's death. This split the community into the Sthavira Nikāya (Elders) and the Mahāsāṃghika (Great Assembly), forming different opinions on several matters.
 
-During the 3rd century BCE, under the patronage of Emperor Ashoka of the Mauryan Empire, Buddhism transformed from a regional Ganges sect into a trans-regional religion. Ashoka is heavily credited with spreading Buddhism by supporting missionaries, providing donations, constructing pillars inscribed with moral principles, and building numerous Buddhist Stupas (shrines). Following this expansion, doctrinal interpretations continued to diverge. Around the 1st century BCE the Mahayana movement emerged as a distinct movement, with expanded canonical scriptures that presented the Bodhisattva path (attaining enlightenment for the benefit of all beings).
+During the 3rd century BCE, under the patronage of Emperor Ashoka of the Mauryan Empire, Buddhism transformed from a regional Ganges sect into a trans-regional religion. Ashoka is heavily credited with spreading Buddhism by supporting missionaries, providing donations, constructing pillars inscribed with moral principles, and building numerous Buddhist stupas (shrines). Following this expansion, doctrinal interpretations continued to diverge. Around the 1st century BCE the Mahayana movement emerged as a distinct movement, with expanded canonical scriptures that presented the Bodhisattva path (attaining enlightenment for the benefit of all beings).
 
 <br>
 
