@@ -25,7 +25,7 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 * Anicca (Impermanence): All of conditioned existence is in constant states of change.
 
-* Dukkha (Suffering): Conditioned existence cannot provide a permanent satisfaction.
+* Dukkha (Suffering): Conditioned existence cannot provide permanent satisfaction.
 
 * Anatta (Non-Self): No permanent "self" or "soul". The "self" is a dynamic collection of changing physical and mental processes.
 
@@ -37,13 +37,13 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 **The Four Noble Truths:**
 
-* Dukkha (suffering). Existence involves suffering, anxiety, pain.
+* Dukkha (suffering): Existence involves suffering, anxiety, pain.
 
-* Samudaya (cause). Suffering is linked to clinging desire, craving, wanting.
+* Samudaya (cause): Suffering is linked to clinging desire, craving, wanting.
 
-* Nirodha (cessation). Suffering may be resolved by overcoming attachments.
+* Nirodha (cessation): Suffering may be resolved by overcoming attachments.
 
-* Magga (path). The "Noble Eightfold Path" is the guide.
+* Magga (path): The "Noble Eightfold Path" is the guide.
 
 <br>
 
@@ -64,6 +64,22 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 * Right Mindfulness: Ensure a clear and watchful awareness of the mind, remaining strongly attentive.
 
 * Right Concentration: Training of the mind through proper meditative practices.
+
+<br>
+
+**The Five Precepts:**
+
+* Abstain from killing: Not to take the life of sentient beings, typically including animals and insects.
+
+* Abstain from stealing: Not to take what is not given, encompassing fraud, forgery, and related activity.
+
+* Abstain from sexual misconduct: Not to participate in harmful or non-consensual sexual actions.
+
+* Abstain from false speech: Not to lie, gossip, or engage in malicious or hateful speech.
+
+* Abstain from intoxicants: Not to drink alcohol, take intoxicating drugs, or use substances that cloud mindfulness.
+
+<br>
 
 ---
 
@@ -107,7 +123,7 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
   * Authority: For Theravada, this is the sole and final authority. They generally view later texts as non-canonical or unverified.
 
-* The Mahayana: The Mahayana Sutras
+* Mahayana: The Mahayana Sutras
 
   * Primary Texts: The Lotus Sutra, Heart Sutra, Diamond Sutra, Avataṃsaka Sutra, Lankavatara Sutra, Pure Land Sutras, etc.
 
@@ -115,9 +131,9 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
   * Authority: For Mahayana, these are often regarded as the highest authority. They typically view the earlier teachings as more specifically foundational and elementary.
 
-* The Vajrayana: The Tantras (Broad Vajrayana) and The Tibetan Canon (Tibetan Buddhism - A form of Vajrayana)
+* Vajrayana: The Tantras (Broad Vajrayana) and The Tibetan Canon (Tibetan Buddhism - A form of Vajrayana)
 
-  * Primary Texts: The Tantras (vast collections used in various schools of Vajrayana) and The Kangyur and Tengyur (used in Tibetan Buddhism, which incorporate the Tantras alongside sutras and commentaries).
+  * Primary Texts: The Tantras (vast collections used in various schools of Vajrayana) and The Kangyur and Tengyur (Tibetan canonical collections that incorporate the Tantras alongside sutras and commentaries).
 
   * Description: These focus on "esoteric" practices using ritual, visualization, and mudras to achieve enlightenment in a single lifetime.
 
@@ -139,7 +155,9 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 ## Popular Verses
 
-***"Mind precedes all mental states. Mind is their chief; they are all mind-made. If with an impure mind a person speaks or acts, suffering follows him like the wheel that follows the foot of the ox."*** ~ Dhammapada 1:1
+***"Mind precedes all mental states. Mind is their chief; they are all mind-made. If with an impure mind a person speaks or acts, suffering follows him like the wheel that follows the foot of the ox."*** ~ The Dhammapada 1:1
+
+***"Form is emptiness, emptiness is form; emptiness is not separate from form, form is not separate from emptiness."*** ~ The Heart Sutra  
 
 <br>
 
@@ -147,13 +165,13 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 ## Early History
 
-Buddhism developed from the teachings of Siddhartha Gautama (The Buddha) in the region of the ancient Indian subcontinent (modern day India and Nepal). The precise dates of his life are debated, but generally place his death between 483 and 400 BCE. Siddhartha was said to be a former prince who renounced his royal life to find the end of suffering, eventually attaining enlightenment (Bodhi) in meditation under a Bodhi tree. He spent the next 45 years teaching his doctrines, including the "Middle Way", a path between extreme asceticism and sensual indulgence.
+Buddhism developed from the teachings of Siddhartha Gautama (The Buddha) in the region of the ancient Indian subcontinent (modern day India and Nepal). The precise dates of his life are debated, but generally place his death between 483 and 400 BCE. Siddhartha was said to be a former prince who renounced his royal life to find the end of suffering, eventually attaining enlightenment (Bodhi) in meditation under a fig tree, later known as the Bodhi tree. He spent the next 45 years teaching his doctrines, including the "Middle Way", a path between extreme asceticism and sensual indulgence.
 
-The movement initially consisted of a small group of monastic followers (the Sangha) who wandered with The Buddha, and lay supporters who provided them with food and robes. The Buddha gained the patronage of kings like Bimbisara and Pasenadi, allowing the Sangha (assembly) to grow rapidly, gathering several thousand followers. After The Buddha's death, his teachings were preserved orally, until eventually being written down in the 1st century BCE.
+The movement initially consisted of a small group of monastic followers (the Sangha, or assembly) who wandered with The Buddha, and lay supporters who provided them with food and robes. The Buddha gained the patronage of kings like Bimbisara and Pasenadi, allowing the Sangha to grow rapidly, gathering several thousand followers. After The Buddha's death, his teachings were preserved orally, until eventually being written down in the 1st century BCE.
 
-Differing interpretations over monastic rules, and according to late accounts, the nature of an Arhat (enlightened being), eventually led to the first major schism roughly a century after The Buddha's death. This split the community into the Sthavira Nikāya (Elders) and the Mahāsāṃghika (Great Assembly), forming different opinions on several matters.
+Differing interpretations over monastic rules, and according to later accounts, the nature of an Arhat (enlightened being), eventually led to the first major schism roughly a century after The Buddha's death. This split the community into the Sthavira Nikāya (Elders) and the Mahāsāṃghika (Great Assembly), forming different opinions on several matters.
 
-During the 3rd century BCE, under the patronage of Emperor Ashoka of the Mauryan Empire, Buddhism transformed from a regional Ganges sect into a trans-regional religion. Ashoka is heavily credited with spreading Buddhism by supporting missionaries, providing donations, constructing pillars inscribed with moral principles, and building numerous Buddhist stupas (shrines). Following this expansion, doctrinal interpretations continued to diverge. Around the 1st century BCE the Mahayana movement emerged as a distinct movement, with expanded canonical scriptures that presented the Bodhisattva path (attaining enlightenment for the benefit of all beings).
+During the 3rd century BCE, under the patronage of Emperor Ashoka of the Mauryan Empire, Buddhism transformed from a regional Ganges sect into a trans-regional religion. Ashoka is heavily credited with spreading Buddhism by supporting missionaries, providing donations, constructing pillars inscribed with moral principles, and building numerous Buddhist stupas (shrines). Following this expansion, doctrinal interpretations continued to diverge. Around the 1st century BCE the Mahayana movement emerged as a distinct tradition, with expanded canonical scriptures that presented the Bodhisattva path (attaining enlightenment for the benefit of all beings).
 
 <br>
 
