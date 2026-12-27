@@ -21,21 +21,33 @@ Christianity is a religion based on the life and teachings of Jesus (Yeshua) of 
 
 <br>
 
+**Membership:**
+
+* 2.3 - 2.6 billion adherents
+
+<br>
+
+**Starting Date:**
+
+* 30s - 40s CE
+
+<br>
+
 **Brief Summaries of Common Teachings:**
 
-* Miraculous birth: Jesus was born through a virgin mother.
+* Miraculous Birth: Jesus's entry into the world is attributed to divine intervention, most widely understood as birth through a virgin mother, though also interpreted through spiritual, symbolic, or alternative lenses in other traditions.
 
 * Jesus and God the Father: Jesus is viewed as uniquely connected to God, though his exact nature is interpreted differently across various traditions, typically as Trinitarian or Non-Trinitarian.
 
-* Crucifixion and Return: Jesus was crucified on a cross, and was resurrected or reappeared in some form three days later.
+* Crucifixion and Resurrection: Jesus was executed by crucifixion, after which his followers proclaimed he rose from the dead. Most major traditions affirm a bodily resurrection, while various early Christian groups and later theological perspectives have understood the event in spiritual, visionary, or symbolic ways.
 
-* The Second Coming: Jesus will return or reveal himself again to humanity.
+* The Second Coming: Jesus will return or reveal himself again to humanity. Some have also considered that this has already been fulfilled depending on interpretation.
 
 * Sin: Humans are sinners, and Jesus plays a crucial role in resolving this sin.
 
 <br>
 
-**Narrative of Christian beliefs:**
+**Narrative of Christian Beliefs:**
 
 * Creation: God creates the cosmos, forms humanity, and establishes a relationship with creation.
 
@@ -49,7 +61,7 @@ Christianity is a religion based on the life and teachings of Jesus (Yeshua) of 
 
 **Common Practices:**
 
-(Because Christianity encompasses thousands of denominations worldwide, how these practices are performed, or whether certain rites are observed at all, varies widely.)
+(Christianity encompasses thousands of denominations worldwide, so how these practices are performed, or whether certain rites are observed at all, varies widely.)
 
 * Communal Worship: Regular gatherings for scripture reading, teaching, music, and fellowship. The majority of branches worship on Sunday, though some (such as Seventh-day Adventists) observe Saturday. Services may range from ancient, structured liturgies to informal contemporary gatherings.
 
@@ -69,19 +81,7 @@ Christianity is a religion based on the life and teachings of Jesus (Yeshua) of 
 
 <br>
 
-**Membership:**
-
-* 2.3 - 2.6 billion adherents
-
-<br>
-
-**Starting Date:**
-
-* 30s - 40s CE
-
-<br>
-
-**Popular Denominations:**
+**Major Branches:**
 
 * Catholicism (~50% of adherents / ~1.2 - 1.3 billion)
 
@@ -123,7 +123,7 @@ Christianity is a religion based on the life and teachings of Jesus (Yeshua) of 
 
   * Description: Omits the Deuterocanonical books (often termed "Apocrypha") from doctrinal authority, though early Protestant printings sometimes included them for historical context or ethical reflection.
 
-  * Authority: Bound by Sola Scriptura (Scripture alone) as the ultimate and infallible rule of faith and doctrine; historical creeds, councils, and clergy remain strictly subordinate to the biblical text.
+  * Authority: Bound by Sola Scriptura (Scripture alone) as a supreme authority of faith and doctrine; historical creeds, councils, and clergy remain subordinate to the biblical text.
 
 * Eastern Orthodoxy: The Eastern Orthodox Canon (Varies by Tradition, often 76 to 79 Books)
 
@@ -211,7 +211,7 @@ Jewish-Christian Groups (Jewish Law Keepers):
 
 * The Ebionites: A Jewish-Christian movement that regarded Jesus as a human Messiah (denying his divinity), insisting on the necessity of continuing to follow the Jewish Law for all believers, and rejecting the teachings of Paul.
 
-* The Nazarenes: Early Jewish followers who accepted Jesus's divinity and the Virgin Birth but, unlike Gentile converts, continued to observe Jewish customs and rituals.
+* The Nazarenes: Early Jewish followers who accepted Jesus's divine sonship and the Virgin Birth but, unlike Gentile converts, continued to observe Jewish customs and rituals.
 
 Gentile-Christian Groups (Free from Jewish Law):
 
