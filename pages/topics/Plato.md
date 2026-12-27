@@ -9,6 +9,6 @@ tags:
 
 # Plato
 
-<img src="{{ image }}" alt="{{ title }}" class="topic-page-image">
+<img src="{{ image }}" alt="{{ title }}" class="topic-page-image" width="412" height="412" fetchpriority="high" decoding="async">
 
 ## This topic is under development

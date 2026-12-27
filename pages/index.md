@@ -26,7 +26,7 @@ loadTopics: true
 <div id="topic-grid">
   {%- for topic in collections.topics %}
       <a href="{{ topic.url }}" class="topic-card" data-tags="{{ topic.data.tags | join: ' ' | downcase }}">
-        <img src="{{ topic.data.image }}" alt="{{ topic.data.title }}" loading="lazy" decoding="async">
+        <img src="{{ topic.data.image }}" alt="{{ topic.data.title }}" width="800" height="800" loading="{% if forloop.index <= 3 %}eager{% else %}lazy{% endif %}" decoding="async"{% if forloop.index == 1 %} fetchpriority="high"{% endif %}>
         <div class="topic-card-content">
           <h2>{{ topic.data.title }}</h2>
         </div>
