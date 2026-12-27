@@ -21,6 +21,18 @@ Christianity is a religion based on the life and teachings of Jesus (Yeshua) of 
 
 <br>
 
+**Membership:**
+
+* 2.3 - 2.6 billion adherents
+
+<br>
+
+**Starting Date:**
+
+* 30s - 40s CE
+
+<br>
+
 **Brief Summaries of Common Teachings:**
 
 * Miraculous birth: Jesus was born through a virgin mother.
@@ -69,19 +81,7 @@ Christianity is a religion based on the life and teachings of Jesus (Yeshua) of 
 
 <br>
 
-**Membership:**
-
-* 2.3 - 2.6 billion adherents
-
-<br>
-
-**Starting Date:**
-
-* 30s - 40s CE
-
-<br>
-
-**Popular Denominations:**
+**Major Branches:**
 
 * Catholicism (~50% of adherents / ~1.2 - 1.3 billion)
 

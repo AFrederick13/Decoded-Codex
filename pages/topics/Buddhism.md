@@ -21,6 +21,18 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 <br>
 
+**Membership:**
+
+* 300 - 500 million adherents
+
+<br>
+
+**Starting Date:**
+
+* 6th - 5th Century BCE
+
+<br>
+
 **Brief Summaries of Common Teachings:**
 
 * Anicca (Impermanence): All of conditioned existence is in constant states of change.
@@ -85,19 +97,7 @@ Buddhism is a philosophical framework and a religion believed to have primarily 
 
 <br>
 
-**Membership:**
-
-* 300 - 500 million adherents
-
-<br>
-
-**Starting Date:**
-
-* 6th - 5th Century BCE
-
-<br>
-
-**Popular Branches:**
+**Major Branches:**
 
 * **Mahayana** ('Great Vehicle') 53% - 62% of followers
   
