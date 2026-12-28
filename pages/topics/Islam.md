@@ -8,7 +8,6 @@ tags:
   - Religion
   - Abrahamic
   - Muslim
-  - Islamist
   - Allah
   - Middle East
 ---
