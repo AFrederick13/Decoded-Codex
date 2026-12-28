@@ -1,6 +1,7 @@
 ---
 title: Plato
 layout: base.njk
+description: "Explore and understand Plato."
 image: /images/topics/plato.webp
 tags:
   - Plato

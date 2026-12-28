@@ -1,6 +1,7 @@
 ---
 title: Wicca
 layout: base.njk
+description: "Explore and understand Wicca."
 image: /images/topics/wicca.webp
 tags:
   - Wicca

@@ -32,15 +32,17 @@ After making changes to the code, run in terminal:
 
 * `git push origin develop` (Push the changes to the GitHub repo branch develop)
 
+If permissible, review and merge the pull request on GitHub to combine the develop branch and the main branch.
+
 ---
 
 #### Description
 
-Decoded Codex is a website for exploring the world's various Religions and Philosophies. I have been heavily interested in studying Religion and Philosophy for over ten years, and frequently find people misunderstanding these topics. This website is both for others - that they can learn about these subjects that shape our world and societies, and for me - to finally document my own research in writing (or code!).
+Decoded Codex is a website for exploring the world's various religions and philosophies. I have been heavily interested in studying religion and philosophy since 2015, and frequently find people misunderstanding and misrepresenting these topics. This website is both for others - that they can learn about these subjects that shape our world and societies, and for me - to finally document my own research in writing (or code!).
 
-Decodedcodex.com launched live officially (very bare bones) on October 1st of 2025, but I first began the development around September 21st of 2025. You can follow my commit history and everything I have done on my GitHub (linked on the bottom of every page on the site). Quite a bit a research went into what the site should look like, the tools to use, and the entire process of development. SSG (Static Site Generators) seemed to be a good choice for consistantly structuring the code and writing markdown files for ease of content updates, as this will be a text/article heavy site. I choose to use Eleventy (11ty), as the learning curve seemed a bit easier, runs in JavaScript (a language I am familiar with already), and still allows for alot of control over the project.
+Decodedcodex.com launched live officially (very bare bones) on October 1st of 2025, but I first began the development around September 21st of 2025. You can follow my commit history and everything I have done on my GitHub (linked on the bottom of every page on the site). Quite a bit of research went into what the site should look like, the tools to use, and the entire process of development. SSG (Static Site Generators) seemed to be a good choice for consistently structuring the code and writing Markdown files for ease of content updates, as this will be a text/article-heavy site. I chose to use Eleventy (11ty), as the learning curve seemed a bit easier, it runs in JavaScript (a language I am familiar with already), and still allows for a lot of control over the project.
 
-Going through the entire process from just simply having a homepage on a local development server, to building and deploying the project live required alot more than I had realized at first, but I learned so many things along the way. I wanted to try to follow modern development industry standards to familiarize my self with at the least a somewhat professional development process.
+Going through the entire process from just simply having a homepage on a local development server, to building and deploying the project live required a lot more than I had realized at first, but I learned so many things along the way. I wanted to try to follow modern development industry standards to familiarize myself with at least a somewhat professional development process.
 
 What I used and learned in the development of Decoded Codex:
 
@@ -58,13 +60,13 @@ What I used and learned in the development of Decoded Codex:
 
 * **Nunjucks**: Templating for reusable layouts
 
-* **YAML**: Managing metadata and github actions
+* **YAML**: Managing metadata and GitHub Actions
 
 * **GitHub Actions**: Site build and deployment
 
 * **Git/GitHub**: Version control and project hosting
 
-* **Industry Standards**: Organized file structure, Commits, Workflows, Maintaining multiple branches, Pull requests, Issues, and Testing
+* **Industry Standards**: Organized file structure, commits, workflows, maintaining multiple branches, pull requests, issues, and testing
 
 ---
 
@@ -78,23 +80,27 @@ This is a folder for Nunjucks (.njk) templates used throughout the site. Inside 
 
   * This is essential HTML code needed for device web browsers to render the page.
 
-* The "header", which has the Navigation bar at the top of every page
+* The "header", which has the navigation bar at the top of every page
 
-  * The header holds the Nav Bar, displayed on every page of the site for easy access to the main site homepage, the about page, and the contact page.
+  * The header holds the nav bar, displayed on every page of the site for easy access to the home page, the about page, and the contact page.
 
 * The "main" section, which holds the individual content of each page, varying depending on which page is being loaded
 
-  * This is a placeholder. The pages load their own unique content from their individual files
+  * This is a technical placeholder. The pages load their own unique content from their individual files.
 
-* The "footer", which displays the copyright and project name, and a link to the github repository
+  * It conditionally includes `data-pagefind-body` (omitted on `index.md` or when `search: false` is set) so Pagefind only indexes main article content and skips the header, footer, and excluded pages.
 
-  * The footer is shown on every page of the site, always showing the project name, copyright, and a link to the GitHub repository.
+* The "footer", which displays the copyright, project name, and a link to the GitHub repository
+
+  * The footer is shown on every page of the site, always showing the project name, copyright, and a link to the GitHub repository (with `rel="noopener noreferrer"`).
 
 * JavaScript conditionals intended to reduce page load times and unnecessary overhead on other pages
 
-  * "if loadSearch" is intended to 'ask the question' if it is necessary to load the search bar on whatever the current page is. It is only needed on the Home Page "index.html/md", but I haven't decided if I want it on every other page sitewide yet, so it is used to reduce the overhead of loading the search bar on every page if the search bar is not even being displayed on that specific page.
+  * `if loadSearch` checks whether the current page needs the Pagefind search bar stylesheet and scripts. It is currently only enabled on the home page (`index.md`), avoiding unnecessary overhead on pages that do not display search.
 
-  * "if loadTopics" does the same as above. It is not necessary to run the script for displaying every topic card image and links for the topic pages on every single page of the site, as the Home Page "index.html/md" is the only page that needs to run this script.
+  * `if loadTopics` checks whether the current page needs `js/topics.js` for the topic filter buttons (`All`, `Philosophy`, `Religion`). The topic cards themselves are rendered statically by Eleventy at build time; this script only powers filtering on the home page.
+
+* Metadata tags in `<head>` include the page title, explicit per-page `<meta name="description">`, and an absolute `<link rel="canonical">` URL pointing to `https://www.decodedcodex.com`.
 
 ---
 
@@ -111,23 +117,23 @@ This is the "output" folder for the SSG (Static Site Generator). It holds the fi
 
   * this is the final build of the contact page in HTML. Its source is the "contact.md" file.
 
-* index
+* index.html
 
-  * this is the final build of the home page in HTML. Its source is the "index.md" file.
+  * This is the final build of the home page in HTML. Its source is `pages/index.md`.
 
 * css
 
-  * this is the final build of the css (styling). Its source is the "style.css" file.
+  * This is the final build of the CSS (styling). Its source is `css/style.css`.
 
 * images
 
-  * this contains all image files used throughout the site, output build only. Its source is the "images" folder (a completely different folder not inside of "_site")
+  * This contains all image files copied into the final build. Its source is the top-level `images` folder (not inside `_site`).
 
 * js
 
-  * search.js is the final build of the JavaScript for the "PageFind" search bar UI.
+  * `search.js` is the copied JavaScript for the Pagefind search bar UI.
 
-  * topic.js is the final build of the JavaScript used for displaying the "topic cards" or individual topic pages on the Home Page of the site.
+  * `topics.js` is the copied JavaScript used for filtering the topic cards on the home page.
 
 * pagefind
 
@@ -141,7 +147,7 @@ This is the "output" folder for the SSG (Static Site Generator). It holds the fi
 
 **.github / workflows (deploy.yml)**
 
-This is the file used for the final site deployment through GitHub. It uses the "Main" branch of the repo for building and deploying the site. It will automatically run `npm install` to ensure packages and dependencies are updated and included. It will automatically run `npm run build` to ensure a fresh build of the `_site` output folder, which is the actual folder/files used for the final site. GitHub Actions runs, building the static site and assets, and deploys through GitHub Pages hosting.
+This is the workflow used for building and deploying the site through GitHub Actions. It triggers on pushes to the `main` branch, runs `npm install` and `npm run build` to generate a fresh `_site` output folder, and then deploys that artifact to GitHub Pages. Because the `deploy` job depends on `build` (`needs: build`), a failed build should stop before deploying and leave the previously published site live.
 
 ---
 
@@ -151,20 +157,22 @@ This is the Cascading Style Sheet for the entire site. It contains all the styli
 
 style.css has been modified numerous times to ensure a friendly user interface and layout for most, if not all, devices. Spacing is used between all elements for clarity and an uncluttered feel, and a common dark and gold theme style is used on all pages. (Note: I am not fond of "light mode" or bright displays. An option to toggle to a light mode may be considered, but I will likely have "dark mode" as the default. Please avoid large bright or white areas when modifying CSS, unless within a designated light mode display toggle.)
 
-Max character width is set to 120ch in "main", so text is not stretched excessively long across wider displays/screens. Line-height is set to 1.75 in "p" as the default is too cramped. Most elements are "centered" to the middle of the page, except for main bodies of text and lists.
+`main` uses `width: 100%`, `max-width: 120ch`, and `box-sizing: border-box` so content stays centered without stretching excessively long across wider displays or shrinking below the width needed for the 3-column desktop topic grid. Line-height is set to `1.75` on `p` and `main li` as the default is too cramped. System default fonts (`serif`, and `sans-serif` for body text/lists) are used directly with no external font imports currently.
+
+The `#search` container reserves the exact height of the Pagefind search bar (`calc(64px * var(--pagefind-ui-scale, 0.8))`) and uses `#search:empty` to display a matching placeholder bar until Pagefind mounts, preventing the page from jumping on slower connections.
 
 > [!IMPORTANT]
 > **Image Rendering and CSS**
 
-All site images are very particular on how they are displayed, and it was a significant challenge to get every image to display correctly. There are many bizarre edge cases that occurred, such as nearly all images displaying properly except for one or two that may be slightly cut off. The behavior is somewhat unpredictable, and any changes to how images are displayed need to be thoroughly checked and reviewed site-wide. Use caution editing the CSS that may affect images. Many hours were spent on just getting the images to display correctly on most devices, and they are often the first thing to break when changes are made.
+All site images have been historically sensitive to CSS changes, with past edge cases where certain images were stretched, cropped unevenly, or collapsed the grid layout. Images now use explicit HTML `width`/`height` attributes, CSS `aspect-ratio`, `object-fit: cover`, and subtle placeholder backgrounds, and `main` sets `width: 100%` so the grid stays 3 columns on desktop/larger tablets and 2 columns on mobile. Even so, test image-related CSS changes carefully on both desktop and mobile before pushing any changes that may effect images or topic card display.
 
 ---
 
 **images**
 
-This folder contains all images/pictures used throughout the site, and this is the source folder for adding or removing any images. "Home" contains the main site image (a mystical looking open book written in an unknown language). "topics" contains the images for all topic/subject pages. Changes to images are welcome, but need strict approval to maintain proper representation of the corresponding subject. Consider the imagery used particularly in religions, whereby it may be offensive in some cases to the practitioners.
+This folder contains all images used throughout the site, and is the source folder for adding or removing any images. `Home` contains the main site image (`DecodedCodex.webp`, an open book written in an unknown language). `topics` contains the images for all topic/subject pages. Changes to images are welcome, but need strict approval to maintain proper representation of the corresponding subject. Consider the imagery used particularly in religions, whereby it may be offensive in some cases to the practitioners.
 
-The images are rendered by providing the image source path in the `image:` tag at the very top of each markdown page, using the placeholder `{{ image }}` within the in-line HTML `img` tags, and are defined by the class: `topic-page-image`.
+Images are optimized as WebP files capped at 800px on the longest side. Topic pages render their image using the `image:` front-matter field and `{{ image }}` inside an `<img>` tag with class `topic-page-image` and explicit `width`/`height`, `fetchpriority="high"`, and `decoding="async"`. On the home page, the first 3 cards load eagerly (with `fetchpriority="high"` on the first) and the rest load lazily.
 
 ---
 
@@ -172,29 +180,29 @@ The images are rendered by providing the image source path in the `image:` tag a
 
 This folder contains the JavaScript (JS) for the project.
 
-* **search.js** is the script for the "PageFind" search system.
+* **search.js** is the script for the Pagefind search system.
 
-  * PageFind is a simple search function to automatically display results indexed within the site. Users can type in keywords to get results for the corresponding page on the site, allowing for ease of navigation and information locating. The Pagefind tool crawls the files in the output folder `_site`, analyzing the texts, headings, and metadata to create a search index. Pagefind builds the index and WebAssembly files for rapid site searching, and the pre-built UI (user interface) components that are utilized in `search.js`.
+  * Pagefind is a static search tool that indexes the built HTML in `_site` (specifically elements marked `data-pagefind-body`), generating the search index, WebAssembly files, and pre-built UI components used by `search.js`.
 
-* index.md contains the "div" tag that holds the Pagefind UI search bar, with an id of "search".
+* `pages/index.md` contains the empty `<div id="search"></div>` container where Pagefind mounts its UI.
 
-* The base function is actually very simple, straightforward, and automatic; however, I personally found a few minor issues and improvements to make.
+* Customizations in `search.js`:
 
-  * By default, when a Pagefind result is displayed, the "text" of the result is the clickable link, but the image displayed in the same result is not "clickable". This seemed very unintuitive from a user perspective, so I added code to access the whole "element" of the result, so that users can click anywhere in the "box" of each search result to navigate to the corresponding page.
+  * **Full-card clickable results:** By default, only the title text in a Pagefind result is a link, leaving the thumbnail and excerpt unclickable. A guarded `click` listener on `#search` lets users click anywhere inside a result box to navigate, while preserving native browser behavior for right-click, middle-click, modifier-keys (`Ctrl`/`Cmd`/`Shift`/`Alt`), nested sub-result links, and text selection.
 
-  * "search: false" and "search: true". Pagefind locates any result on any page of the site. It also seemed strange to get results in the search for the Home Page, considering the search bar is only located on the Home Page itself. It seemed redundant to have search results displayed for a page that the user is already on. Using `search: false` in the front matter of the markdown files excludes that page from showing up in the Pagefind search results. This is also used on topic pages that are created but seem "out of place" currently, to hide them completely.
+  * **Excluding pages (`search: false`):** Indexing is enabled by default for all pages except `pages/index.md`. Setting `search: false` in a page's front matter omits `data-pagefind-body` from `<main>` in `base.njk`, keeping that page out of search results (useful for hiding draft or out-of-place pages).
 
-  * There is a small "form" function intended to resolve browser "errors/issues" for the search system being listed as an HTML "form" but not having a designated form "ID" tag. I don't believe it is working correctly as is, but it is overall a very minor perfectionist issue.
+  * **Form accessibility & DevTools compliance:** Assigns `id`/`name` and `autocomplete="off"` to both the Pagefind-generated `<form>` and `<input>` elements, resolving browser DevTools warnings without showing browser form-history popups.
 
-  * A function for ensuring the DOM (Document Object Model) is loaded before rendering the search bar UI exists to ensure the site is effectively loaded prior to generating the search bar for usage.
+  * **Auto-scroll on focus/input:** Smoothly scrolls the search bar to the top of the viewport after a short delay when focused or typed into (accounting for mobile on-screen keyboard animations).
 
-* **topics.js** is the script for filtering the "topic cards".
+  * **Safe initialization:** Checks `document.readyState` so `initSearch` runs immediately if the DOM is already parsed, or waits for `DOMContentLoaded`.
 
-  * Each topic page exists in a "collection" of Topics, each having "tags" in their metadata.
+* **topics.js** is the script for filtering the topic cards on the home page.
 
-  * There is a function for checking that the DOM (Document Object Model) is fully loaded before running the main function "initTopics". This ensures that the HTML is loaded before running the main JavaScript, to avoid errors. Issues have occurred where the filter buttons did not function as they were loaded prior to the "topics", thereby not "finding" anything to filter.
+  * Each topic page carries `tags` in its front matter, which `index.md` outputs as a space-separated `data-tags` attribute on each card. Clicking a filter button (`All`, `Philosophy`, `Religion`) shows or hides cards matching that tag.
 
-  * Each topic page has "tags" at the very top of each markdown file, allowing for filters to be used to access the corresponding page. This is used currently with the buttons on the homepage, but allows for more future content filtering later.
+  * Checks `document.readyState` before running `initTopics` so the filter buttons and topic cards are guaranteed to exist before event listeners are attached.
 
 ---
 
@@ -208,33 +216,31 @@ This folder contains all the third-party libraries and dependencies required by 
 
 This folder holds all the "pages" of the site, all of which are markdown files. At the top level, it holds "about.md", "contact.md" and "index.md".
 
-* about.md is the "about" page for the site. It has the main site image (the mystical open book picture), and a short summary of what decodedcodex is, the author, and what to expect from the site for users.
+* `about.md` is the About page for the site. It has the main site image (the open book picture) and a short summary of what Decoded Codex is, the author, and what to expect from the site.
 
-* contact.md is the "contact" page for the site. It has the main site image (the mystical open book picture) and a functional contact form, with the script that runs the form at the bottom of the page.
+* `contact.md` is the Contact page for the site. It has the main site image (the open book picture) and a functional contact form, with the script that runs the form at the bottom of the page.
 
-  * The contact form utilizes "form-spree", a third-party form management system. This will take the input from the form, and submit it to form-spree, which will then email me the input from the form. This provides a barrier between me and the users, so I do not need to publicly list my email on the site, but can be emailed directly by any user on my site. The free tier allows for 50 form submissions per month. Both the email field and text field of the form are "required", reducing the ability of spam, and having the user enter a valid email address.
+  * The contact form utilizes Formspree, a third-party form management service. Submissions are sent to Formspree, which emails me the message without exposing my email address publicly on the site. The free tier allows for 50 form submissions per month. Both the email and message fields are required, reducing spam and validating email format.
 
-  * By default, if a user submitted the form it would redirect them to a designated form spree submission successful page. Then, if the user clicked "back" on the browser to return to decodedcodex, it would show the contact page with the form still filled out from their previous submission. This seemed problematic to me for several reasons. The redirect seemed inconvenient, and I wanted the submission to feel more effortless. The text still being "filled out" inside the form even after a user successfully submitted the form also seemed strange to me.
+  * By default, submitting the form redirects to a Formspree confirmation page, and navigating back leaves the form filled in. The inline script prevents that redirect, displays status text directly on the page, disables the submit button while sending, and resets the form on success.
 
-  * The script at the bottom ideally does two things. One, it prevents the default page redirect, and instead displays text on the page itself whether or not the submission was successful. Two, it will reset the form upon a successful submission, clearing all the form fields, emptying the input boxes.
+* `index.md` is the primary home page for the entire site.
 
-* index.md is the primary "Home Page" for the entire site.
+  * `eleventyExcludeFromCollections: true` prevents this page from being included in Eleventy's topic collections.
 
-  * "eleventyExcludeFromCollections: true" causes this page to not be included in the "collection" of topics and topic pages.
+  * `loadSearch: true` loads Pagefind's CSS/JS and `js/search.js`.
 
-  * "loadSearch: true" causes this page to render the Pagefind search bar.
+  * `loadTopics: true` loads `js/topics.js` for the topic filter buttons.
 
-  * "loadTopics: true" causes this page to load the "Topics", the collection of subject pages inside the "topics" folder.
+  * The `<div id="search"></div>` container holds the Pagefind search bar UI.
 
-  * The "div" tag with the id of "search" is used to display the Pagefind search bar, it is the container actually holding the UI.
+  * The `<div id="filter-buttons">` container holds the topic filter buttons (`All`, `Philosophy`, `Religion`).
 
-  * The "div" tag with the id of "filter-buttons" is used to display the buttons on the homepage for filtering the topics.
-
-  * The "div" tag with the id of "topic-grid" is used to display the "grid" of the "topics".
+  * The `<div id="topic-grid">` container renders all topic cards from `collections.topics` at build time (sorted alphabetically in `.eleventy.js`).
 
 **topics**
 
-This folder contains all of the "topics". It is the individual pages or subjects, for each topic. Each of these follow a similar format, but differ on content. These are still in early stages, and it is undecided how these will look and change over time. Currently, as of December 28th 2025, only Buddhism.md and Christianity.md contain any meaningful content. The research required is extensive, and maintaining accuracy is crucial for each subject. This is the part of the project (Decoded Codex) that will take the most time, possibly my entire lifetime if the project lives that long.
+This folder contains all individual topic pages as Markdown files, using hyphens for multi-word filenames (e.g., `Friedrich-Nietzsche.md`, `Immanuel-Kant.md`, `Rene-Descartes.md`). Each page sets its own explicit `description:` in front matter. These pages are still in early stages, and the research required is extensive. Maintaining accuracy is crucial for each subject, and also exceptionally difficult. Even I unfortunately make comprimises and outright mistakes, otherwise nothing would ever get done or be finalized by me. This is the part of Decoded Codex that will take the most time, possibly my entire lifetime (and beyond?) if the project lives that long.
 
 ---
 
@@ -243,34 +249,34 @@ This folder contains all of the "topics". It is the individual pages or subjects
 
 This is the primary configuration file for Eleventy (11ty), the Static Site Generator (SSG) used for this project.
 
-* "addCollection" is used to build the collection of "topics". All markdown files within the "pages/topics" directory are passed into the collectionApi that Eleventy provides. This is used for maintaining and displaying all the topic pages on the Home Page (index.md/html), and for filtering the topics. The project has many pages, and likely over time will have a substantial amount of pages in total. This is used to dynamically "collect" all the topic pages, past, present and future, and render them. Without this function, none of the pages will show up on the Home Page.
+* `addCollection("topics")` collects all Markdown files in `pages/topics/`, filters out any with `published: false` or `eleventyExcludeFromCollections: true`, and sorts them alphabetically by `title`. This dynamically feeds all topic pages into the home page grid in `pages/index.md`.
 
-* "addPassthroughCopy" is used to link various files into the build such as: CSS, JS, and images. These files will not be properly linked, or function in the final output without being added to "addPassthroughCopy" eleventyConfig. Any additional "loose" files may need to be added to this list in order to work correctly.
+* `addPassthroughCopy` copies static assets (`css`, `images`, and `js`) directly into `_site`. Any new static folder added later will also need to be registered here.
 
-* `setWatchThrottleWaitTime` halts the build process after detecting changes from saved files. This is useful to prevent errors in the build process during live development with conflicting or mismatched files saving and re-building simultaneously.
+* `setWatchThrottleWaitTime(100)` briefly waits (100ms) after file changes during local development to avoid unnecessary overlapping rebuilds when saving files.
 
-* The final "return" takes input of "pages" (all files within the pages folder, including topics), outputs the final build into "_site", and includes the files within "_includes" (the Nunjucks templates).
+* The returned config sets `input: "pages"`, `output: "_site"`, and `includes: "../_includes"` (where Nunjucks layouts live).
 
 ---
 
 **.gitignore**
 
-Everything inside this file will be ignored by Git. If a file should not be included in Git or the GitHub repo, add the exact file name to this file. `node_modules` and `_site` are both in this file. The `node_modules` folder is massive and contains numerous temporary build artifacts. Any necessary dependencies are recorded in `package.json` and `package-lock.json`, and it is highly inefficient to push the `node_modules` folder every time a change is made. The `_site` folder contains the final output, but it is automatically re-generated by GitHub running the build process on their end. Nothing in this file is directly modified anyway, and there should be no need to include it in Git history.
+Everything listed in this file is ignored by Git. Both `node_modules` and `_site` are ignored because `node_modules` is reconstructed from `package.json` / `package-lock.json` via `npm install`, and `_site` is automatically regenerated during GitHub Actions builds via `npm run build`.
 
 ---
 
 **CNAME**
 
-This is a "Canonical Name", which is used as a DNS (Domain Name System) record for the domain name used for the site. It is needed to "point" to the correct domain name where the site is accessed.
+Contains the custom domain name (`www.decodedcodex.com`) so GitHub Pages knows which domain to serve the site on. The actual DNS CNAME record itself is configured at the domain registrar, currently PorkBun.
 
 ---
 
 **package-lock.json**
 
-This is a JSON file containing all Node Package Manager (NPM) packages and dependencies. This is used to track all dependencies used within the project, ensuring different devices and programmers can work on the same project in a consistent manner.
+Records the exact resolved npm dependency tree so different devices and CI builds install consistent package versions.
 
 ---
 
 **package.json**
 
-This is a JSON file that provides metadata and basic information of the dependencies used for the project. It also hosts the scripts used in the terminal to run commands for the project, such as `build` and `start`.
+Defines project metadata, dependencies (`@11ty/eleventy`, `pagefind`, `rimraf`), and terminal scripts (`start`, `build`, `clean`).

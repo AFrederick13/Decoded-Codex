@@ -1,6 +1,7 @@
 ---
 title: Hinduism
 layout: base.njk
+description: "Explore and understand Hinduism."
 image: /images/topics/hinduism.webp
 tags:
   - Hinduism

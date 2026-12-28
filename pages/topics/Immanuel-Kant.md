@@ -1,6 +1,7 @@
 ---
 title: Immanuel Kant
 layout: base.njk
+description: "Explore and understand Immanuel Kant."
 image: /images/topics/immanuel-kant.webp
 tags:
   - Philosophy

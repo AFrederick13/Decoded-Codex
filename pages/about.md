@@ -9,7 +9,7 @@ image: /images/Home/DecodedCodex.webp
 
 ## A resource for exploring the world's diverse religions and philosophies
 
-<img src="/images/Home/DecodedCodex.webp" alt="Unknown Book" id="site-image" width="800" height="600" fetchpriority="high" decoding="async">
+<img src="/images/Home/DecodedCodex.webp" alt="An open book written in an unknown language" id="site-image" width="800" height="600" fetchpriority="high" decoding="async">
 
 Launched on October 1st 2025, Decoded Codex is a personal project designed to expand understanding between traditions and beliefs.
 

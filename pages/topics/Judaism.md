@@ -1,6 +1,7 @@
 ---
 title: Judaism
 layout: base.njk
+description: "Explore and understand Judaism."
 image: /images/topics/judaism.webp
 tags:
   - Judaism
