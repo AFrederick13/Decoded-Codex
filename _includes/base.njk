@@ -6,7 +6,7 @@
   <title>{{ title }}</title>
   <meta name="description" content="{{ description }}">
   <link rel="icon" href="/images/Home/DecodedCodex.webp" type="image/webp">
-  <link rel="canonical" href="{{ page.url | url }}">
+  <link rel="canonical" href="https://www.decodedcodex.com{{ page.url | url }}">
   <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
   {% if loadSearch %}
     <link href="{{ '/pagefind/pagefind-ui.css' | url }}" rel="stylesheet">
@@ -18,8 +18,8 @@
     <nav>
       <ul>
         <li><a href="/">Home</a></li>
-        <li><a href="/about">About</a></li>
-        <li><a href="/contact">Contact</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
       </ul>
     </nav>
   </header>
@@ -30,7 +30,7 @@
 
   <footer>
     <p>Copyright: &copy; 2026 Decoded Codex. All rights reserved.</p>
-    <p><a href="https://github.com/AFrederick13/Decoded-Codex" target="_blank">View Source Code on GitHub</a></p>
+    <p><a href="https://github.com/AFrederick13/Decoded-Codex" target="_blank" rel="noopener noreferrer">View Source Code on GitHub</a></p>
   </footer>
 
 
