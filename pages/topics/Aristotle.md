@@ -1,6 +1,7 @@
 ---
 title: Aristotle
 layout: base.njk
+description: "Explore and understand Aristotle."
 image: /images/topics/aristotle.webp
 tags:
   - Aristotle

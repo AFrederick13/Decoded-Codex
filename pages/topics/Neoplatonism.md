@@ -1,6 +1,7 @@
 ---
 title: Neoplatonism
 layout: base.njk
+description: "Explore and understand Neoplatonism."
 image: /images/topics/neoplatonism.webp
 tags:
   - Philosophy

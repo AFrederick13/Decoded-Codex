@@ -1,6 +1,7 @@
 ---
 title: Confucianism
 layout: base.njk
+description: "Explore and understand Confucianism."
 image: /images/topics/confucianism.webp
 tags:
   - Confucianism

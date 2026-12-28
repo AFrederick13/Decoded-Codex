@@ -1,6 +1,7 @@
 ---
 title: Mormonism
 layout: base.njk
+description: "Explore and understand Mormonism."
 image: /images/topics/mormonism.webp
 tags:
   - Religion

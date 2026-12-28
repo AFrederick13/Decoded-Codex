@@ -1,6 +1,7 @@
 ---
 title: Hermeticism
 layout: base.njk
+description: "Explore and understand Hermeticism."
 image: /images/topics/hermeticism.webp
 tags:
   - Hermeticism

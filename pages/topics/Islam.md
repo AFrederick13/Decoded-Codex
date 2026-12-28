@@ -1,6 +1,7 @@
 ---
 title: Islam
 layout: base.njk
+description: "Explore and understand Islam."
 image: /images/topics/islam.webp
 tags:
   - Islam

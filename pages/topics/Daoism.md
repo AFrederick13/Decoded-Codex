@@ -1,6 +1,7 @@
 ---
 title: Daoism
 layout: base.njk
+description: "Explore and understand Daoism."
 image: /images/topics/daoism.webp
 tags:
   - Philosophy

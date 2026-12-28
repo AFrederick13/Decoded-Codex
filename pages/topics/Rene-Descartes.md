@@ -1,6 +1,7 @@
 ---
 title: Rene Descartes
 layout: base.njk
+description: "Explore and understand Rene Descartes."
 image: /images/topics/rene-descartes.webp
 tags:
   - Philosophy

@@ -1,6 +1,7 @@
 ---
 title: Theosophy
 layout: base.njk
+description: "Explore and understand Theosophy."
 image: /images/topics/theosophy.webp
 tags:
   - Philosophy

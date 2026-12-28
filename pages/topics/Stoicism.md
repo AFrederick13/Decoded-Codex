@@ -1,6 +1,7 @@
 ---
 title: Stoicism
 layout: base.njk
+description: "Explore and understand Stoicism."
 image: /images/topics/stoicism.webp
 tags:
   - Stoicism

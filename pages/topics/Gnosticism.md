@@ -1,6 +1,7 @@
 ---
 title: Gnosticism
 layout: base.njk
+description: "Explore and understand Gnosticism."
 image: /images/topics/gnosticism.webp
 tags:
   - Religion

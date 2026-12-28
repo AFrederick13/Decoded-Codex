@@ -1,6 +1,7 @@
 ---
 title: Friedrich Nietzsche
 layout: base.njk
+description: "Explore and understand Friedrich Nietzsche."
 image: /images/topics/friedrich-nietzsche.webp
 tags:
   - Nietzsche

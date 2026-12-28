@@ -1,6 +1,7 @@
 ---
 title: Voltaire
 layout: base.njk
+description: "Explore and understand Voltaire."
 image: /images/topics/voltaire.webp
 tags:
   - Voltaire

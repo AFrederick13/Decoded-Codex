@@ -1,6 +1,7 @@
 ---
 title: Satanism
 layout: base.njk
+description: "Explore and understand Satanism."
 image: /images/topics/satanism.webp
 tags:
   - Satanism
