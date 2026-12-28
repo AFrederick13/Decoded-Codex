@@ -11,12 +11,11 @@ body {
   /* Background of the search modal */
   --pagefind-ui-border: #5a5252;
   /* Border color */
-  --pagefind-ui-font: 'Lora', serif;
+  --pagefind-ui-font: serif;
   /* Match the site's font */
 
   text-shadow: black 2px 2px 10px;
-  /* A classic serif font, may need to import this from Google Fonts later */
-  font-family: 'Lora', serif;
+  font-family: serif;
   line-height: 1;
   margin: 0;
   padding: 0;
@@ -40,7 +39,7 @@ p, main li {
 }
 
 h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: serif;
   font-size: 3rem;
   color: #ffc35d;
   padding-bottom: 1rem;
