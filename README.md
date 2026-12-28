@@ -234,7 +234,7 @@ This folder holds all the "pages" of the site, all of which are markdown files. 
 
 **topics**
 
-This folder contains all of the "topics". It is the individual pages or subjects, for each topic. Each of these follow a similar format, but differ on content. These are still in early stages, and it is undecided how these will look and change over time. Currently, as of December 28th 2025, only Buddhism.md and Christianity.md contain any meaningful content. The research required is extensive, and maintaining accuracy is crucial for each subject. This is the part of the project (Decoded Codex) that will take the most time, possibly my entire lifetime if the project lives that long.
+This folder contains all of the "topics". It is the individual pages or subjects, for each topic. Each of these follow a similar format, but differ on content. These are still in early stages, and it is undecided how these will look and change over time. The research required is extensive, and maintaining accuracy is crucial for each subject. This is the part of the project (Decoded Codex) that will take the most time, possibly my entire lifetime if the project lives that long.
 
 ---
 
