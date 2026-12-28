@@ -12,7 +12,7 @@
     <link href="{{ '/pagefind/pagefind-ui.css' | url }}" rel="stylesheet">
   {% endif %}
 </head>
-<body {% if page.inputPath == './pages/index.md' or search == false %} data-pagefind-ignore {% endif %}>
+<body>
 
   <header>
     <nav>
@@ -24,7 +24,7 @@
     </nav>
   </header>
 
-  <main>
+  <main{% if page.inputPath != './pages/index.md' and search != false %} data-pagefind-body{% endif %}>
     {{ content | safe }}
   </main>
 
